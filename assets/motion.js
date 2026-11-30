@@ -17,7 +17,7 @@
   function extras(){
     var s=document.createElement('div'); s.className='scroll-string'; s.innerHTML='<span></span>'; document.body.appendChild(s);
     var bar=s.firstChild, t=null;
-    var a=document.createElement('a'); a.className='corner'; a.href='https://www.instagram.com/ran.guitar_ensemble/'; a.target='_blank'; a.rel='noopener';
+    var a=document.createElement('a'); a.className='corner'; a.href='https://www.instagram.com/noctelie.guitar_ensemble/'; a.target='_blank'; a.rel='noopener';
     a.innerHTML='<span>ご連絡</span>'; document.body.appendChild(a);
     function on(){
       var h=document.documentElement.scrollHeight-innerHeight, p=h>0?scrollY/h:0;
