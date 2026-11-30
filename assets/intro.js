@@ -15,7 +15,7 @@
   '#ran-intro .dots i{position:absolute;width:2px;height:2px;border-radius:50%;background:#eef2f0;opacity:0;animation:riTw 2.4s ease-in-out infinite}'+
   '#ran-intro .disc{position:relative;width:min(300px,70vw);aspect-ratio:1;display:flex;align-items:center;justify-content:center}'+
   '#ran-intro svg.rings{position:absolute;inset:0;width:100%;height:100%;overflow:visible}'+
-  '#ran-intro svg.rings circle{fill:none;stroke:#eef2f0;stroke-dasharray:1000;stroke-dashoffset:1000;animation:riDraw 1.2s cubic-bezier(.6,0,.2,1) forwards}'+
+  '#ran-intro svg.rings circle{fill:none;stroke:#eef2f0;stroke-dasharray:1020 1020;stroke-dashoffset:1020;animation:riDraw 1.2s cubic-bezier(.6,0,.2,1) forwards}'+
   '#ran-intro .r1{stroke-width:1.6}#ran-intro .r2{stroke-width:.45;animation-delay:.2s!important}'+
   '#ran-intro .arc{fill:none;stroke:url(#riG);stroke-width:1.5;stroke-linecap:round;stroke-dasharray:1000;stroke-dashoffset:1000;animation:riDraw .75s cubic-bezier(.5,0,.3,1) 1.35s forwards}'+
   '#ran-intro .star{fill:#e284a8;transform-box:fill-box;transform-origin:center;opacity:0;animation:riStar .9s cubic-bezier(.2,.8,.2,1) 2s forwards}'+
