@@ -46,7 +46,7 @@
   .career{list-style:none;max-width:560px;margin:40px auto 0;text-align:left;border-top:1px solid var(--line)}
   .career li{padding:14px 4px 14px 22px;border-bottom:1px solid var(--line);position:relative;font-size:15px}
   .career li::before{content:"";position:absolute;left:4px;top:50%;width:7px;height:7px;margin-top:-3px;border-radius:50%;background:var(--pink)}
-  .intro .msg{max-width:560px;margin:36px auto 0;text-align:left}
+  .intro .msg{max-width:560px;margin:36px auto 0;text-align:left;word-break:keep-all;overflow-wrap:anywhere}
   .sns{max-width:560px;margin:0 auto;padding:40px 16px 100px}
   .sns ul{list-style:none;border-top:1px solid var(--line)}
   .sns li{border-bottom:1px solid var(--line)}
@@ -126,18 +126,18 @@
   var laurel='<svg viewBox="0 0 132 96" fill="var(--pink)" aria-hidden="true">'+leaf+'<path d="M40 86Q66 98 92 86" fill="none" stroke="var(--pink)" stroke-width="1.2"/></svg>';
   var bx=document.getElementById('badges');
   (m.career||[]).forEach(function(c){
-    var mt=c.match(/(\d+年連続)?(第\d+位|特別金賞|最優秀賞|金賞)/); if(!mt) return;
+    var mt=c.match(/(\d+年連続)?\s*(第\d+位|特別金賞|最優秀賞|金賞)/); if(!mt) return;
     var big=mt[2], sub=mt[1]||'';
-    var label=c.replace(mt[0],'').replace(/（.*?）/g,'').replace(/第\d+回\s*/,'').trim();
+    var label=c.replace(mt[0],'').replace(/（.*?）/g,'').replace(/第[\d〜]+回\s*/,'').trim();
     var b=document.createElement('div'); b.className='badge';
-    b.innerHTML=laurel+'<div class="bt">'+(sub?'<small>'+esc(sub)+'</small>':'')+'<span style="font-size:'+(big.length>3?16:21)+'px">'+esc(big)+'</span></div><div class="bl">'+esc(label)+'</div>';
+    b.innerHTML=laurel+'<div class="bt">'+(sub?'<small>'+esc(sub)+'</small>':'')+'<span style="font-size:'+(big.length>3?16:21)+'px">'+esc(big)+'</span></div><div class="bl">'+esc(label).replace(/全日本学生/g,'全日本学生<wbr>')+'</div>';
     bx.appendChild(b);
   });
   if(!bx.children.length) bx.style.display='none';
   var cl=document.getElementById('career');
   (m.career||[]).forEach(function(c){var li=document.createElement('li');li.textContent=c;cl.appendChild(li);});
   if(!(m.career||[]).length) cl.style.display='none';
-  document.getElementById('msg').innerHTML=m.message?esc(m.message):'';
+  document.getElementById('msg').innerHTML=m.message?esc(m.message).replace(/(として|のち|での|では|には|への|との|[。、・をはがでにとのもへ])/g,'$1<wbr>').replace(/(など)/g,'<wbr>$1').replace(/(\d+〜\d+年)/g,'<span style="white-space:nowrap">$1</span>'):'';
   if(!m.message) document.getElementById('msg').style.display='none';
   if(m.name) document.title=m.name+' | NOCTÉLIE Guitar Ensemble';
 
@@ -149,8 +149,6 @@
     if(url){
       var shown=url.replace(/^https?:\/\/(www\.)?/,'').replace(/\/$/,'');
       li.innerHTML='<a href="'+encodeURI(url)+'" target="_blank" rel="noopener"><span class="label">'+s[0]+'</span><span class="val">'+esc(shown)+'</span></a>';
-    } else if(s[1]==='instagram'||s[1]==='youtube'){
-      li.innerHTML='<div class="row"><span class="label" style="color:var(--sub)">'+s[0]+'</span><span class="val">'+blank('準備中')+'</span></div>';
     } else return;
     ul.appendChild(li);
   });
