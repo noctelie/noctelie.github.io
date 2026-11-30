@@ -7,6 +7,7 @@
   var css=document.createElement('style');
   css.textContent=
   'html.ri body *:not(#ran-intro):not(#ran-intro *){animation-play-state:paused!important}'+
+  'html.ri,html.ri body{background:#17463a}'+
   '#ran-intro{position:fixed;inset:0;z-index:100;background:radial-gradient(70% 55% at 50% 42%,rgba(14,42,35,.55),rgba(14,42,35,0) 70%),url(img/sky_tall.jpg) center/cover no-repeat,#17463a;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;transition:clip-path .9s cubic-bezier(.7,0,.2,1),opacity .4s;clip-path:circle(150% at 50% 50%);cursor:pointer}'+
   '@media (min-aspect-ratio:1/1){#ran-intro{background-image:radial-gradient(60% 60% at 50% 42%,rgba(14,42,35,.55),rgba(14,42,35,0) 70%),url(img/sky_wide.jpg)}}'+
   '#ran-intro.out{clip-path:circle(0% at 50% 42%)}'+
@@ -18,7 +19,7 @@
   '#ran-intro .r1{stroke-width:1.6}#ran-intro .r2{stroke-width:.45;animation-delay:.2s!important}'+
   '#ran-intro .arc{fill:none;stroke:url(#riG);stroke-width:1.5;stroke-linecap:round;stroke-dasharray:1000;stroke-dashoffset:1000;animation:riDraw .75s cubic-bezier(.5,0,.3,1) 1.35s forwards}'+
   '#ran-intro .star{fill:#e284a8;transform-box:fill-box;transform-origin:center;opacity:0;animation:riStar .9s cubic-bezier(.2,.8,.2,1) 2s forwards}'+
-  '#ran-intro .ihead{position:relative;width:27.5%;margin-top:7.5%;animation:riHead 1.2s cubic-bezier(.3,.7,.2,1) .35s both}'+
+  '#ran-intro .ihead{position:relative;width:28%;margin-top:3%;animation:riHead 1.2s cubic-bezier(.3,.7,.2,1) .35s both}'+
   '#ran-intro .iword{width:min(300px,70vw);margin-top:26px;animation:riWord 1s ease 2.2s both}'+
   '@keyframes riDraw{to{stroke-dashoffset:0}}'+
   '@keyframes riTw{0%,100%{opacity:0}50%{opacity:.9}}'+

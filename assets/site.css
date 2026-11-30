@@ -6,7 +6,7 @@
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--ink);font-family:"Noto Sans JP",sans-serif;font-size:16px;line-height:1.9;-webkit-font-smoothing:antialiased;word-break:auto-phrase;text-wrap:pretty;line-break:strict}
+body{background:var(--bg);color:var(--ink);font-family:"Noto Sans JP",sans-serif;font-size:16px;line-height:1.9;-webkit-font-smoothing:antialiased;word-break:keep-all;overflow-wrap:break-word;text-wrap:pretty;line-break:strict}
 /* 短い見出し・名前・実績はスペースの位置だけで改行 */
 h1,h2,h3,.m-name,.m-role,.career li,.role,dt,dd,.lead{word-break:keep-all;overflow-wrap:anywhere}
 img{display:block;max-width:100%}
