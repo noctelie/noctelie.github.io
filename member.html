@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#17463a">
 <title>メンバー | NOCTÉLIE Guitar Ensemble</title>
 <meta name="description" content="ギターアンサンブル Noctélie（NOCTÉLIE Guitar Ensemble）のメンバー紹介。">
 <link rel="icon" href="assets/icon.png">
@@ -137,7 +138,7 @@
   var cl=document.getElementById('career');
   (m.career||[]).forEach(function(c){var li=document.createElement('li');li.textContent=c;cl.appendChild(li);});
   if(!(m.career||[]).length) cl.style.display='none';
-  document.getElementById('msg').innerHTML=m.message?esc(m.message).replace(/(として|のち|での|では|には|への|との|[。、・をはがでにとのもへ])/g,'$1<wbr>').replace(/(など)/g,'<wbr>$1').replace(/(\d+〜\d+年)/g,'<span style="white-space:nowrap">$1</span>'):'';
+  document.getElementById('msg').innerHTML=m.message?esc(m.message):'';
   if(!m.message) document.getElementById('msg').style.display='none';
   if(m.name) document.title=m.name+' | NOCTÉLIE Guitar Ensemble';
 
@@ -156,5 +157,6 @@
 </script>
 <script src="assets/members-list.js"></script>
 <script src="assets/motion.js"></script>
+<script src="assets/wrap.js"></script>
 </body>
 </html>
